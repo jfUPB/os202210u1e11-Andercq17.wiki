@@ -19,6 +19,7 @@ para añadir un nodo dentro de la lista entonces vamos a realizar los siguientes
 1. Iteración dentro de la lista para verificar si hay algun nodo con el mismo nombre, si si entonces se rejecta.
 2. Verificamos con una condición si la bandera de "isempty" está vacía (en 0):
 > Si la lista está vacía, entonces se procede a añadir un nuevo nodo colocando los punteros de la lista apuntándole, tanto el puntero de la cabeza (Head), como el de la cola (last) hacia el nodo a ingresar, y por consiguiente, se pone la bandera de la lista "isempty" en 1 para indicar que la lista ya no está vacía por si se quiere ingresar otro nodo.
+
 > Si la no está vacía, entonces se procede a unir nodos, esto se hace añadiendo el nodo que se va a agregar al final, entonces, se va a llamar al nodo ultimo de la lista "this.last" y se va a indicar que su siguiente va a ser el nodo actual "this.last.next=nodo", y luego se coloca el puntero de la cola de la lista apuntando hacia el nodo que se acaba de agregar "this.last=nodo".
 
 
@@ -33,6 +34,7 @@ para vaciar la lista, simplemente es como borrar o liberar espacio en la memoria
 
 Es bastante sencillo, lo único que se tiene que hacer es una condición, lo cual permite identificar si la bandera de la lista "isempty" está en 0 o en 1:
 > Si la bandera está en 0, es porque la lista está vacía y simplemente se imprime que está vacío.
+
 > Si la bandera está en 1, es porque la lista tiene nodos en ella, a lo cual se procede a hacer un bucle condicional while y antes de el se crea un nodo auxiliar que va a ser igual al nodo cabeza de la lista "this.head", el bucle lo que va a decir es que mientras el nodo auxiliar sea diferente de un nulo, entonces va a imprimir el nombre (char) del nodo al que sea igual, y luego ese nodo pasa a ser igual al siguiente de ese nodo actual que está representando (nodo=nodo.next;).
 
 
