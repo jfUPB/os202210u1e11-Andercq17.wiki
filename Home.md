@@ -37,6 +37,23 @@ Es bastante sencillo, lo único que se tiene que hacer es una condición, lo cua
 
 > Si la bandera está en 1, es porque la lista tiene nodos en ella, a lo cual se procede a hacer un bucle condicional while y antes de el se crea un nodo auxiliar que va a ser igual al nodo cabeza de la lista "this.head", el bucle lo que va a decir es que mientras el nodo auxiliar sea diferente de un nulo, entonces va a imprimir el nombre (char) del nodo al que sea igual, y luego ese nodo pasa a ser igual al siguiente de ese nodo actual que está representando (nodo=nodo.next;).
 
+## Buscar un elemento en la lista
+
+Esta función nos va a permitir buscar un elemento en la lista enlazada, devolviendo así el nombre del elemento cuando este es buscado y encontrado. Siendo lo anterior de la siguiente manera:
+1. se crea un nodo auxiliar que va a ser la cabeza de la lista "this.head", que al igual modo que cuando se va a enlistar los elementos de la lista, este va a estar en un bucle while con la misma condición de iterar mientras el nodo auxiliar sea diferente de NULL.
+2. Se crea una condición dentro del bucle while, la cual va a estar al pendiente de cada iteración, verificando si el nombre del nodo ingresado como parámetro en la función es igual al nombre del nodo auxiliar que está iterando, si es así simplemente retorne el nodo que se pidió.
+3. como final del bucle while, el nodo continúa su rumbo iterando, siendo así el siguiente de su actual "nodo= nodo.next;".
+4. si al final de todas las iteraciones se llega a nulo, se retorna un NULL.
+
+## Remover un evento (nodo) de la lista
+
+Para poder remover o eliminar un nodo de la lista enlazada de eventos, dispondremos de la función creada anteriormente de "buscar un evento", entonces se va a crear dos nodos auxiliares, uno va a verificar si con la función "buscar nodo" le retorna NULL o no, y se procede a hacer lo siguiente:
+
+> Si el valor retornado al nodo auxiliar 1 es igual NULL, significa que no está el nodo en la lista enlazada, por ende simplemente acaba la función con un "return".
+
+> Si el valor retornado al nodo auxiliar 1 es diferente de NULL, entonces lo que se hace es que se va a iterar en la lista con el otro nodo auxiliar (auxiliar2) en la lista e irá comparando nombres del nodo siguiente si es que es igual con el nombre ingresado como parámetro en la función, luego de esto, si encuentra que al evaluar el nodo siguiente el nombre de ese concuerda con el que se quiere eliminar, entonces, simplemente el nodo actual va a ser igual al siguiente del siguiente "nodo=noso.next.next;". 
+
+
 
   
  
